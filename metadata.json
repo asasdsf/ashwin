@@ -1,0 +1,6 @@
+{
+  "name": "RoamMap 3D — Driving Simulator",
+  "description": "Open-world 3D driving simulator with four original illustrated map backgrounds, switchable vehicles, realistic driving controls, minimap teleport, and touch steering wheel.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
